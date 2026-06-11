@@ -5,9 +5,9 @@ export default function Header() {
     <header>
       <div className="company">
         <div className="ico">
-          < FaCube />
+          < FaCube color="gray" />
         </div>
-        <h1>CUBE.CO</h1>
+        <h2>CUBE.CO</h2>
       </div>
     </header>
   );
