@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pliant:ital,wght@0,100..900;1,100..900&display=swap');
+
+header{
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    font-family: "Pliant";
+    background-color: whitesmoke;
+}
+
+.company{
+    display: flex;
+}
+
+.ico{
+    display: block;
+    font-size: 3rem;
+    margin: 20px;
+}
+
+body{
+    font-family: "Inter";
+}
