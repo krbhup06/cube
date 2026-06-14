@@ -1,0 +1,57 @@
+Core Features
+    Profile Section
+        Name
+        Avatar
+        Short bio
+    Daily Overview
+        Current date and time
+        Greeting
+        Weather (optional)
+    Task Manager
+        Add/Edit/Delete tasks
+        Mark completed
+        Priority levels
+    Notes
+        Quick notes
+        Search notes
+    Goals
+        Weekly goals
+        Monthly goals
+        Progress bars
+    Calendar
+        Upcoming events
+        Deadlines
+
+Productivity Features
+    Habit Tracker
+        Exercise
+        Reading
+        Coding
+        Water intake
+    Pomodoro Timer
+        Focus sessions
+        Break sessions
+    Study Tracker
+        Topics learned
+        Hours studied
+    Bookmarks
+        Favorite websites
+        Learning resources
+
+Statistics
+    Task Completion Chart
+    Habit Streaks
+    Time Spent Coding
+    Weekly Summary
+
+Developer-Oriented Features
+    GitHub Activity
+    Current Projects
+    Learning Roadmap
+    Coding Streak Counter
+    
+Nice UI Features
+    Dark/Light Mode
+    Responsive Layout
+    Drag-and-Drop Widgets
+    Customizable Cards

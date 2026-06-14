@@ -4,94 +4,43 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: Inter;
 }
 
-header {
-  display: flex;
-  align-items: center;
-  font-family: "Pliant";
-  color: gray;
+nav{
+  font-family: Pliant;
 }
 
-.company {
-  display: flex;
-  align-items: center;
+.userInfo{
+  width: 180px;
 }
 
-.ico {
-  display: block;
-  font-size: 2rem;
-  margin: 20px;
+.card-main{
+  height: 250px;
+  width: 250px;
+  overflow-y: auto;
+  scrollbar-width: none;
 }
 
-body {
-  font-family: "Inter";
-}
-
-.main {
-  height: 100vh;
-  display: grid;
-  grid-template-columns: 220px 1fr;
-  grid-template-rows: 180px 1fr;
-  overflow: auto;
-}
-
-.aside {
-  height: 100%;
-  background-color: white;
-  border: 1px solid gray;
-}
-
-.userInfo {
-  height: 30px;
-  border-bottom: 1px solid gray;
-  padding: 3px 7px;
-}
-
-.nav-link {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 3px 7px;
-  height: 30px;
-  border-bottom: 1px solid gray;
-}
-
-.sub-link {
-  max-height: 0;
+.card-sm{
+  height: 130px;
+  width: 250px;
   overflow: hidden;
-  opacity: 0;
-  color: gray;
-
-  transition:
-    max-height 0.3s ease,
-    opacity 0.3s ease;
 }
 
-.sub-link.open {
-  max-height: 200px;
-  opacity: 1;
+.main{
+  display: grid;
+  grid-template-columns: 180px 1fr;
 }
 
-.sub-link p {
-  height: 27px;
-  padding: 3px 10px;
-  border-bottom: 1px solid gray;
+.event-add-box{
+  left: 250px;
+  top: -3px;
 }
 
-.open {
-  max-height: 27px;
-  opacity: 1;
-}
-
-.arrow {
-  transition: transform 0.3s ease;
-}
-
-.arrow.up {
-  transform: rotate(180deg);
-}
-
-.container {
-  background-color: rgb(46, 164, 255);
+.event-form{
+  height: 265px;
+  width: 180px;
+  overflow-y: scroll;
+  scrollbar-width: none;
 }
