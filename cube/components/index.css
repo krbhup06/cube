@@ -11,6 +11,7 @@ nav{
   font-family: Pliant;
 }
 
+
 .userInfo{
   width: 180px;
 }
@@ -28,19 +29,20 @@ nav{
   overflow: hidden;
 }
 
-.main{
-  display: grid;
-  grid-template-columns: 180px 1fr;
-}
-
 .event-add-box{
   left: 250px;
   top: -3px;
 }
 
 .event-form{
-  height: 265px;
+  height: 195px;
   width: 180px;
   overflow-y: scroll;
   scrollbar-width: none;
+}
+
+.tickBox{
+  width: 24px;
+  height: 24px;
+  transition: background-color 0.3s ease ;
 }

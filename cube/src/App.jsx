@@ -1,5 +1,6 @@
 import Body from "../components/Body";
 import Header from '../components/Header'
+import Footer from '../components/Footer'
 
 
 export default function App() {
@@ -7,6 +8,7 @@ export default function App() {
     <>
     <Header />
     <Body />
+    <Footer/>
     </>
   );
 }

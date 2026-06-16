@@ -35,7 +35,7 @@ export default function ToDo() {
         <input ref={inputRef} type="text" className="w-75" />
 
         <div type="button" className="btn btn-secondary" onClick={addTask}>
-          +
+          &#10009;
         </div>
       </div>
       <div className="mt-0 p-0">
